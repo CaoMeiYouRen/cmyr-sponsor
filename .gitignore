@@ -39,3 +39,5 @@ temp
 .cache.json
 *.png
 *.webp
+# dependfix
+dependfix-reports/
