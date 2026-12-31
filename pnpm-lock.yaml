@@ -35,8 +35,8 @@ importers:
         specifier: ^3.1179.0
         version: 3.1179.0
       cloudflare:
-        specifier: ^7.3.0
-        version: 7.3.0
+        specifier: ^7.5.0
+        version: 7.5.0
       dotenv:
         specifier: ^18.0.10
         version: 18.0.10
@@ -1209,8 +1209,8 @@ packages:
     resolution: {integrity: sha512-JQHZ2QMW6l3aH/j6xCqQThY/9OH4D/9ls34cgkUBiEeocRTU04tHfKPBsUK1PqZCUQM7GiA0IIXJSuXHI64Kbg==}
     engines: {node: '>=0.8'}
 
-  cloudflare@7.3.0:
-    resolution: {integrity: sha512-0P4cMFjzdIe388E57xNCV2wKzv1ZVZqMFu7+p2gsZuggbXs39xTKtXJN8FACkKh+xjLQ7dNruNlT/aT+9ajJtg==}
+  cloudflare@7.5.0:
+    resolution: {integrity: sha512-7r26p4k+FFZn766K/ItIV/XLZ40AUHcsgdMGfUeNvP81sVbIH69CNQE3q6Nwpt/+GBDomWANaYy0ctjnu+eKRg==}
     hasBin: true
 
   color-convert@1.9.3:
@@ -3890,7 +3890,7 @@ snapshots:
 
   clone@1.0.4: {}
 
-  cloudflare@7.3.0: {}
+  cloudflare@7.5.0: {}
 
   color-convert@1.9.3:
     dependencies:
